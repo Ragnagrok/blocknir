@@ -64,7 +64,7 @@ PROJECT=ruta/al/proyecto.json npm run dev
 
 ## Usarlo en un juego
 
-Todavía no está en npm. Se instala desde GitHub; `three` es una dependencia par:
+Está [en npm](https://www.npmjs.com/package/blocknir); `three` es una dependencia par:
 
 ```sh
 npm install three blocknir
@@ -127,6 +127,20 @@ npm run build:site  # site/: el editor y los ejemplos como sitio estático
 npx tsx tools/test-editor.ts             # maneja el editor con mouse y teclado reales
 npx tsx tools/render-audio.ts <carpeta>  # pasa música y sonidos a WAV y revisa los niveles
 ```
+
+## Hecho con Blocknir
+
+- **La Aventura de Ragnablocks**, un libro interactivo que enseña a programar a chicos de 9 a 14 años, con 59
+  actividades para jugar en el navegador: [en castellano](https://libro.ragnablocks.com.ar) y
+  [en inglés](https://book.ragnablocks.com.ar). El lenguaje de bloques, el editor de bloques, los tableros
+  en 3D y el sonido son del engine (`blocks`, `blocks-ui`, `blocks-3d`, `audio`, `kit`). El libro es un
+  producto aparte y no es de código abierto.
+
+## Apoyar el proyecto
+
+Blocknir es gratis y tiene licencia MIT. Si te sirve, podés apoyar su desarrollo en
+[Cafecito](https://cafecito.app/sawady) o en [GitHub Sponsors](https://github.com/sponsors/sawady). Los
+errores y las ideas son bienvenidos en los [issues](https://github.com/Ragnagrok/blocknir/issues).
 
 ## Licencia
 
